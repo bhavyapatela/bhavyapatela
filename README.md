@@ -1,5 +1,7 @@
 # About Me:
-I'm a Software Engineer building scalable data-driven products and intelligent systems. I have experience building full-stack applications, REST APIs, and data-driven platforms using Python, FastAPI, Next.js, PostgreSQL, SQL, and Docker.
+I'm Bhavya, an AI-driven engineer who loves rage coding. I've built [Polaris](http://seopolaris.com/), the north star for SEO teams.
+
+[Synk](https://github.com/bhavyapatela/synk) is a playbook I've built for engineers like me who have limited tokens but unlimited desires. It is designed to work across Claude Code, Cursor, Antigravity, and other skill-compatible agents.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhavyapatela/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Bhxvya11) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bhavyapatela100@gmail.com) 
